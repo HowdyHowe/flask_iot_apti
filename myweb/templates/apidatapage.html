@@ -1,0 +1,15 @@
+{% extends 'index.html' %}
+
+{% block content %}
+
+<div class="flex flex-col justify-center mx-auto w-fit h-screen">
+
+{% for x, i in final_data.items() %}
+    <h1 class="m-2 mx-auto text-2xl font-bold">{{ x }}: {{ i }}</h1>
+{% endfor %}
+
+    <a class="m-2 mx-auto" href="/reqdatapage">Ambil Data</a>
+    <a class="m-2 mx-auto" href="/">Kembali</a>
+</div>
+
+{% endblock content %}
